@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Scary Maze</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Butcherman&family=Eater&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/lvl2.css">
+  <script src="./js/game.js" defer></script>
+  <script src="./js/maze.js" defer></script>
+  <script src="./js/play.js" defer></script>
+  <script>
+    if (performance.navigation.type === performance.navigation.TYPE_RELOAD) {
+      window.location.href = "play.html";
+    }
+  </script>
+
+</head>
+
+<body>
+
+  <h1 id="status">Stay on the path!</h1>
+
+  <div id="wall">
+    <div id="row1">
+      <div id="pathB" class="path"></div>
+    </div>
+    <div id="row2">
+      <div id="pathD" class="path"></div>
+    </div>
+    <div id="row3">
+      <div id="pathA" class="path"></div>
+    </div>
+    <div id="row4">
+      <div id="pathE" class="path"></div>
+    </div>
+    <div id="row5">
+      <div id="pathF" class="path next-lvl2"></div>
+      <div id="pathG" class="path"></div>
+    </div>
+  </div>
+
+</body>
+</html>

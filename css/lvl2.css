@@ -1,0 +1,117 @@
+body {
+  text-align: center;
+  font-family: "Eater", system-ui;
+  cursor: url('https://cdn.cursors-4u.net/previews/ghost-82780f02-32.webp') 32 32, auto !important;
+  background-image: url(https://media1.tenor.com/m/BxxRacg1OdwAAAAd/background-dripping.gif);
+  background-color: darkred; 
+  background-repeat: no-repeat; 
+  background-size: cover; 
+  background-position: center; 
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;     
+}
+
+#status{
+  margin-top: -55px;
+}
+
+#wall {
+  width: 600px;
+  height: 600px;
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  
+}
+
+#row1{
+  margin: 0;
+  display: flex;
+  flex-direction: row;
+  width: 500px;
+  transform: translate(40px, -55px);
+}
+#pathB{
+  height: 100px;
+  width: 500px;
+  padding: 0;
+  margin: 0;
+}
+
+#row2{
+  margin: 0;
+  display: flex;
+  flex-direction: row;
+  width: 50px;
+  transform: translate(40px, -56px);
+}
+#pathD{
+  height: 120px;
+  width: 50px;
+  padding: 0;
+  margin: 0;
+}
+
+#row3{
+  margin: 0;
+  display: flex;
+  flex-direction: row;
+  width: 500px;
+  transform: translate(40px, -56px);
+}
+#pathA{
+  height: 50px;
+  width: 500px;
+  padding: 0;
+  margin: 0;
+}
+
+#row4{
+  margin: 0;
+  display: flex;
+  flex-direction: row;
+  width: 50px;
+  transform: translate(490px, -56px);
+}
+#pathE{
+  height: 170px;
+  width: 50px;
+  padding: 0;
+  margin: 0;
+}
+
+#row5{
+  margin: 0;
+  display: flex;
+  flex-direction: row;
+  width: 500px;
+  transform: translate(40px, -56px);
+}
+#pathG{
+  height: 50px;
+  width: 450px;
+  padding: 0;
+  margin: 0;
+}
+#pathF{
+  height: 50px;
+  width: 50px;
+  padding: 0;
+  margin: 0;
+}
+
+.path {
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.next-lvl2{
+  background-color: red;
+} 

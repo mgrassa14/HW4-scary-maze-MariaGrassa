@@ -1,0 +1,72 @@
+body {
+  text-align: center;
+  font-family: "Eater", system-ui;
+  cursor: url('https://cdn.cursors-4u.net/previews/ghost-82780f02-32.webp') 32 32, auto !important;
+  background-image: url(https://media1.tenor.com/m/BxxRacg1OdwAAAAd/background-dripping.gif);
+  background-color: darkred; 
+  background-repeat: no-repeat; 
+  background-size: cover; 
+  background-position: center; 
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;     
+}
+
+#status{
+  margin-top: -55px;
+}
+
+#wall {
+  width: 600px;
+  height: 600px;
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  
+}
+
+#row1{
+  margin: 0;
+  display: flex;
+  flex-direction: row;
+  width: 480px;
+  transform: translate(60px, -40px);
+}
+#pathB{
+  height: 100px;
+  width: 450px;
+  padding: 0;
+  margin: 0;
+}
+#pathC{
+  height: 100px;
+  width: 30px;
+}
+
+#row2{
+  margin: 0;
+  display: flex;
+  flex-direction: row;
+  width: 200px;
+  transform: translate(60px, -40px);
+}
+#pathD{
+  width: 200px;
+  height: 400px;
+  padding: 0px;
+} 
+
+.path {
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.next-lvl1{
+  background-color: red;
+}
